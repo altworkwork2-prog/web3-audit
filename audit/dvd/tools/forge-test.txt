@@ -1,0 +1,150 @@
+No files changed, compilation skipped
+
+Ran 1 test for test/puppet-v3/PuppetV3.t.sol:PuppetV3Challenge
+[FAIL: vm.envString: environment variable "MAINNET_FORKING_URL" not found] setUp() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 9.75ms (0.00ns CPU time)
+
+Ran 1 test for test/curvy-puppet/CurvyPuppet.t.sol:CurvyPuppetChallenge
+[FAIL: vm.envString: environment variable "MAINNET_FORKING_URL" not found] setUp() (gas: 0)
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 9.74ms (0.00ns CPU time)
+
+Ran 2 tests for test/side-entrance/SideEntrance.t.sol:SideEntranceChallenge
+[PASS] test_assertInitialState() (gas: 12972)
+[FAIL: Pool still has ETH: 1000000000000000000000 != 0] test_sideEntrance() (gas: 10925)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 11.76ms (930.83µs CPU time)
+
+Ran 2 tests for test/abi-smuggling/ABISmuggling.t.sol:ABISmugglingChallenge
+[FAIL: Vault still has tokens: 1000000000000000000000000 != 0] test_abiSmuggling() (gas: 15858)
+[PASS] test_assertInitialState() (gas: 32700)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 11.77ms (855.12µs CPU time)
+
+Ran 2 tests for test/selfie/Selfie.t.sol:SelfieChallenge
+[PASS] test_assertInitialState() (gas: 23788)
+[FAIL: Pool still has tokens: 1500000000000000000000000 != 0] test_selfie() (gas: 15859)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 11.78ms (928.88µs CPU time)
+
+Ran 2 tests for test/compromised/Compromised.t.sol:CompromisedChallenge
+[PASS] test_assertInitialState() (gas: 40514)
+[FAIL: assertion failed: 999000000000000000000 != 0] test_compromised() (gas: 7805)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 11.77ms (954.12µs CPU time)
+
+Ran 2 tests for test/climber/Climber.t.sol:ClimberChallenge
+[PASS] test_assertInitialState() (gas: 63641)
+[FAIL: Vault still has tokens: 10000000000000000000000000 != 0] test_climber() (gas: 15813)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 11.80ms (1.14ms CPU time)
+
+Ran 2 tests for test/shards/Shards.t.sol:ShardsChallenge
+[PASS] test_assertInitialState() (gas: 80141)
+[FAIL: Marketplace still has tokens: 0 <= 75000000000000000] test_shards() (gas: 24024)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 11.94ms (1.14ms CPU time)
+
+Ran 2 tests for test/truster/Truster.t.sol:TrusterChallenge
+[PASS] test_assertInitialState() (gas: 21982)
+[FAIL: Player executed more than one tx: 0 != 1] test_truster() (gas: 6768)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 11.99ms (1.11ms CPU time)
+
+Ran 2 tests for test/naive-receiver/NaiveReceiver.t.sol:NaiveReceiverChallenge
+[PASS] test_assertInitialState() (gas: 34594)
+[FAIL: Unexpected balance in receiver contract: 10000000000000000000 != 0] test_naiveReceiver() (gas: 16784)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 12.01ms (1.38ms CPU time)
+
+Ran 2 tests for test/backdoor/Backdoor.t.sol:BackdoorChallenge
+[PASS] test_assertInitialState() (gas: 56040)
+[FAIL: Player executed more than one tx: 0 != 1] test_backdoor() (gas: 6798)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 11.98ms (1.44ms CPU time)
+
+Ran 2 tests for test/puppet/Puppet.t.sol:PuppetChallenge
+[PASS] test_assertInitialState() (gas: 49224)
+[FAIL: Player executed more than one tx: 0 != 1] test_puppet() (gas: 6843)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 2.10ms (56.33µs CPU time)
+
+Ran 2 tests for test/withdrawal/Withdrawal.t.sol:WithdrawalChallenge
+[PASS] test_assertInitialState() (gas: 50741)
+[FAIL: assertion failed: 1000000000000000000000000 >= 1000000000000000000000000] test_withdrawal() (gas: 15609)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 355.67µs (49.29µs CPU time)
+
+Ran 2 tests for test/puppet-v2/PuppetV2.t.sol:PuppetV2Challenge
+[PASS] test_assertInitialState() (gas: 50329)
+[FAIL: Lending pool still has tokens: 1000000000000000000000000 != 0] test_puppetV2() (gas: 15887)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 2.57ms (52.38µs CPU time)
+
+Ran 2 tests for test/free-rider/FreeRider.t.sol:FreeRiderChallenge
+[PASS] test_assertInitialState() (gas: 82130)
+[FAIL: ERC721InsufficientApproval(0x8202e87CCCc6cc631040a3dD1b7A1A54Fbbc47aA, 0)] test_freeRider() (gas: 22898)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 13.37ms (512.08µs CPU time)
+
+Ran 2 tests for test/unstoppable/Unstoppable.t.sol:UnstoppableChallenge
+[PASS] test_assertInitialState() (gas: 57303)
+[FAIL: FlashLoanStatus param mismatch at success: expected=false, got=true] test_unstoppable() (gas: 101728)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 13.54ms (110.96µs CPU time)
+
+Ran 2 tests for test/wallet-mining/WalletMining.t.sol:WalletMiningChallenge
+[PASS] test_assertInitialState() (gas: 89612)
+[FAIL: No code at user's deposit address: 0 == 0] test_walletMining() (gas: 21647)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 5.09ms (74.79µs CPU time)
+
+Ran 2 tests for test/the-rewarder/TheRewarder.t.sol:TheRewarderChallenge
+[PASS] test_assertInitialState() (gas: 61573)
+[FAIL: Too much DVT in distributor: 9997497975612005191 >= 10000000000000000] test_theRewarder() (gas: 15822)
+Suite result: FAILED. 1 passed; 1 failed; 0 skipped; finished in 21.34ms (104.21µs CPU time)
+
+Ran 18 test suites in 29.61ms (184.67ms CPU time): 16 tests passed, 18 failed, 0 skipped (34 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/abi-smuggling/ABISmuggling.t.sol:ABISmugglingChallenge
+[FAIL: Vault still has tokens: 1000000000000000000000000 != 0] test_abiSmuggling() (gas: 15858)
+
+Encountered 1 failing test in test/backdoor/Backdoor.t.sol:BackdoorChallenge
+[FAIL: Player executed more than one tx: 0 != 1] test_backdoor() (gas: 6798)
+
+Encountered 1 failing test in test/climber/Climber.t.sol:ClimberChallenge
+[FAIL: Vault still has tokens: 10000000000000000000000000 != 0] test_climber() (gas: 15813)
+
+Encountered 1 failing test in test/compromised/Compromised.t.sol:CompromisedChallenge
+[FAIL: assertion failed: 999000000000000000000 != 0] test_compromised() (gas: 7805)
+
+Encountered 1 failing test in test/curvy-puppet/CurvyPuppet.t.sol:CurvyPuppetChallenge
+[FAIL: vm.envString: environment variable "MAINNET_FORKING_URL" not found] setUp() (gas: 0)
+
+Encountered 1 failing test in test/free-rider/FreeRider.t.sol:FreeRiderChallenge
+[FAIL: ERC721InsufficientApproval(0x8202e87CCCc6cc631040a3dD1b7A1A54Fbbc47aA, 0)] test_freeRider() (gas: 22898)
+
+Encountered 1 failing test in test/naive-receiver/NaiveReceiver.t.sol:NaiveReceiverChallenge
+[FAIL: Unexpected balance in receiver contract: 10000000000000000000 != 0] test_naiveReceiver() (gas: 16784)
+
+Encountered 1 failing test in test/puppet-v2/PuppetV2.t.sol:PuppetV2Challenge
+[FAIL: Lending pool still has tokens: 1000000000000000000000000 != 0] test_puppetV2() (gas: 15887)
+
+Encountered 1 failing test in test/puppet-v3/PuppetV3.t.sol:PuppetV3Challenge
+[FAIL: vm.envString: environment variable "MAINNET_FORKING_URL" not found] setUp() (gas: 0)
+
+Encountered 1 failing test in test/puppet/Puppet.t.sol:PuppetChallenge
+[FAIL: Player executed more than one tx: 0 != 1] test_puppet() (gas: 6843)
+
+Encountered 1 failing test in test/selfie/Selfie.t.sol:SelfieChallenge
+[FAIL: Pool still has tokens: 1500000000000000000000000 != 0] test_selfie() (gas: 15859)
+
+Encountered 1 failing test in test/shards/Shards.t.sol:ShardsChallenge
+[FAIL: Marketplace still has tokens: 0 <= 75000000000000000] test_shards() (gas: 24024)
+
+Encountered 1 failing test in test/side-entrance/SideEntrance.t.sol:SideEntranceChallenge
+[FAIL: Pool still has ETH: 1000000000000000000000 != 0] test_sideEntrance() (gas: 10925)
+
+Encountered 1 failing test in test/the-rewarder/TheRewarder.t.sol:TheRewarderChallenge
+[FAIL: Too much DVT in distributor: 9997497975612005191 >= 10000000000000000] test_theRewarder() (gas: 15822)
+
+Encountered 1 failing test in test/truster/Truster.t.sol:TrusterChallenge
+[FAIL: Player executed more than one tx: 0 != 1] test_truster() (gas: 6768)
+
+Encountered 1 failing test in test/unstoppable/Unstoppable.t.sol:UnstoppableChallenge
+[FAIL: FlashLoanStatus param mismatch at success: expected=false, got=true] test_unstoppable() (gas: 101728)
+
+Encountered 1 failing test in test/wallet-mining/WalletMining.t.sol:WalletMiningChallenge
+[FAIL: No code at user's deposit address: 0 == 0] test_walletMining() (gas: 21647)
+
+Encountered 1 failing test in test/withdrawal/Withdrawal.t.sol:WithdrawalChallenge
+[FAIL: assertion failed: 1000000000000000000000000 >= 1000000000000000000000000] test_withdrawal() (gas: 15609)
+
+Encountered a total of 18 failing tests, 16 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 18 failed tests

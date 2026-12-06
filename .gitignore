@@ -1,0 +1,17 @@
+# Foundry / build artifacts (regenerable)
+out/
+cache/
+broadcast/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
+# Cloned third-party source fetched into audit workspaces
+# (re-fetch with scripts/fetch-onchain-source.sh or git clone to re-run PoCs)
+audit/*/src/
+
+# Downloaded archives / audit targets (keep out of the plugin repo)
+*.zip

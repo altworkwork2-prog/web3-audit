@@ -1,0 +1,16 @@
+{
+  "name": "secops-web3",
+  "owner": {
+    "name": "Security Team"
+  },
+  "metadata": {
+    "description": "Internal marketplace with Web3 security auditing tools."
+  },
+  "plugins": [
+    {
+      "name": "web3-audit",
+      "source": "./web3-audit",
+      "description": "Smart contract & dApp security audit agent: EVM/Solidity, Solana/Rust, Move, dApp web layer. Static tools, specialist reviewers, PoC on local forks, audit report."
+    }
+  ]
+}

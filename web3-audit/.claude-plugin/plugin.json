@@ -1,0 +1,9 @@
+{
+  "name": "web3-audit",
+  "version": "0.1.0",
+  "description": "Security audit agent for crypto projects: EVM/Solidity, Solana/Rust, Move (Sui/Aptos), and the dApp web layer. Runs static analyzers, dispatches specialist reviewer subagents, proves findings with PoC tests on local forks, and writes an audit report.",
+  "author": {
+    "name": "Security Team"
+  },
+  "keywords": ["security", "audit", "solidity", "solana", "move", "web3", "smart-contracts", "bug-bounty"]
+}

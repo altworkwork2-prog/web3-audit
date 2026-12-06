@@ -1,0 +1,5 @@
+forge-std/=../../src/lib/forge-std/src/
+@openzeppelin/contracts/=../../src/lib/openzeppelin-contracts/contracts/
+solady/=../../src/lib/solady/src/
+solmate/=../../src/lib/solmate/src/
+dvd/=../../src/src/
